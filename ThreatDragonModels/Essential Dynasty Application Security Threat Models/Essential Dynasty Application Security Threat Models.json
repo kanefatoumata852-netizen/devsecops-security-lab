@@ -1,0 +1,32 @@
+{
+  "version": "2.6.2",
+  "release_version": "",
+  "released_at": "",
+  "summary": {
+    "title": "Essential Dynasty Application Security Threat Models",
+    "owner": "Fatoumata Kane",
+    "description": "Threat model identifying potential security threats affecting Essential Dynasty's website, mobile application, customer information, and third-party services.",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "Essential Dynasty Threat Model",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": [],
+        "description": "STRIDE"
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "Application Security Team",
+    "threatTop": 0
+  }
+}
